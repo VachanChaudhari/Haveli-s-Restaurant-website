@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haveli's Restaurant | Authentic Mughlai & North Indian Heritage Dining</title>
+    <!-- Meta Description for SEO -->
+    <meta name="description" content="Experience premium Mughlai & North Indian dining at Haveli's Restaurant. Famous for juicy Chicken Tandoori, soft Garlic Naan, slow-cooked Mutton Rogan Josh, cozy heritage interiors, and family-friendly atmosphere.">
+    
+    <!-- Google Fonts: Cinzel (heritage/royal) & Outfit (clean, modern sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons via CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom CSS Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== HEADER & NAVIGATION ==================== -->
+    <header id="main-header">
+        <div class="header-container">
+            <a href="#hero" class="logo">
+                <span class="logo-haveli">HAVELI'S</span>
+                <span class="logo-sub">RESTAURANT</span>
+            </a>
+            
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About & Vibe</a></li>
+                    <li><a href="#menu" class="nav-link">Our Menu</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#reviews" class="nav-link">Guest Reviews</a></li>
+                    <li><a href="#reservation" class="nav-link">Book a Table</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="#reservation" class="btn btn-primary btn-sm" id="btn-header-book">
+                    <i data-lucide="calendar-days"></i> Book Table
+                </a>
+                <button class="mobile-nav-toggle" id="menu-toggle-btn" aria-label="Toggle Navigation Menu">
+                    <i data-lucide="menu" id="toggle-icon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="hero">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-content-container">
+            <div class="status-badge-container">
+                <span class="status-badge" id="operation-status">
+                    <span class="status-dot"></span> Open Now: 8:00 AM - 10:00 PM
+                </span>
+            </div>
+            
+            <h1 class="hero-title">
+                <span class="title-pre animate-fade-in">Experience Heritage Taste</span>
+                <span class="title-main animate-slide-up">Haveli's Restaurant</span>
+            </h1>
+            
+            <p class="hero-tagline animate-fade-in-delayed">
+                Indulge in authentic, slowly-roasted Mughlai delicacies, richly spayed North Indian curries, and handcrafted clay-oven breads inside an atmosphere designed with majestic royal Indian heritage.
+            </p>
+            
+            <div class="hero-buttons animate-fade-in-delayed">
+                <a href="#menu" class="btn btn-gold btn-lg" id="hero-btn-menu">
+                    <i data-lucide="utensils-crosslines"></i> Explore Our Menu
+                </a>
+                <a href="#reservation" class="btn btn-outline btn-lg" id="hero-btn-book">
+                    <i data-lucide="calendar"></i> Reserve A Table
+                </a>
+            </div>
+            
+            <div class="hero-highlights">
+                <div class="highlight-item">
+                    <div class="highlight-icon"><i data-lucide="star"></i></div>
+                    <div class="highlight-text">
+                        <h4>4.8 / 5 Rating</h4>
+                        <p>500+ Google Reviews</p>
+                    </div>
+                </div>
+                <div class="highlight-item">
+                    <div class="highlight-icon"><i data-lucide="flame"></i></div>
+                    <div class="highlight-text">
+                        <h4>Clay Oven Roast</h4>
+                        <p>Authentic Tandoor</p>
+                    </div>
+                </div>
+                <div class="highlight-item">
+                    <div class="highlight-icon"><i data-lucide="car"></i></div>
+                    <div class="highlight-text">
+                        <h4>Ample Parking</h4>
+                        <p>Convenient Travel Stop</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Decorative golden wave curve -->
+        <div class="hero-bottom-curve">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,42.4V0Z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT & AMBIENCE SECTION ==================== -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">Traditional Elegance & Vibe</span>
+                <h2 class="section-title">An Authentic Heritage Experience</h2>
+                <div class="title-decoration">
+                    <span class="line"></span>
+                    <i data-lucide="gem"></i>
+                    <span class="line"></span>
+                </div>
+            </div>
+            
+            <div class="about-grid">
+                <!-- Text Content Side -->
+                <div class="about-text-content">
+                    <h3>Where Royal Architecture Meets Culinary Mastery</h3>
+                    <p>
+                        Located in the heart of Modasa, Gujarat, **Haveli's Restaurant** is not just a place to eat—it's a journey into the royal eras of India. Inspired by traditional, majestic Indian <em>Haveli</em> architecture, our dining space features warm sandstone finishes, beautiful traditional brick arches, and sophisticated glass screens that blend cultural history with premium modern comfort.
+                    </p>
+                    <p>
+                        We take immense pride in our signature clay tandoor. Our chefs, trained in ancestral culinary traditions, use authentic methods to grill succulent tandoori meats and bake fresh, pillowy naans right in front of your eyes. With soft candlelight dining, cozy family booths, and attentive staff, we provide a warm, comfortable haven for travelers, friends, and family gatherings alike.
+                    </p>
+                    
+                    <div class="about-feature-list">
+                        <div class="feature-card">
+                            <i data-lucide="shield-check" class="feature-icon"></i>
+                            <div class="feature-info">
+                                <h4>Premium Hygiene</h4>
+                                <p>Strict cleanliness in our kitchen and guest areas.</p>
+                            </div>
+                        </div>
+                        <div class="feature-card">
+                            <i data-lucide="users" class="feature-icon"></i>
+                            <div class="feature-info">
+                                <h4>Family Cozy Dining</h4>
+                                <p>Spacious, comfortable seating sections for large family groups.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Live Ambience Visual Slider Side -->
+                <div class="about-visuals">
+                    <div class="slider-container" id="ambience-slider">
+                        <div class="slide active">
+                            <img src="assets/dining_ambience.png" alt="Haveli's Restaurant Indoor Warm Dining Seating">
+                            <div class="slide-caption">
+                                <h4>Cozy Family Dining Spaces</h4>
+                                <p>Warm ambient lighting and rich heritage decor for your comfort.</p>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <img src="assets/tandoor_cooking.png" alt="Professional Chef baking fresh naan in clay tandoor oven">
+                            <div class="slide-caption">
+                                <h4>Active Live Tandoor</h4>
+                                <p>Watch our chefs craft steaming hot clay-oven flatbreads.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Slider Controls -->
+                        <button class="slider-btn prev" id="slider-prev-btn" aria-label="Previous Slide">
+                            <i data-lucide="chevron-left"></i>
+                        </button>
+                        <button class="slider-btn next" id="slider-next-btn" aria-label="Next Slide">
+                            <i data-lucide="chevron-right"></i>
+                        </button>
+                        
+                        <!-- Dots indicator -->
+                        <div class="slider-dots" id="slider-dots-container">
+                            <span class="dot active" data-slide="0"></span>
+                            <span class="dot" data-slide="1"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DYNAMIC MENU SECTION ==================== -->
+    <section id="menu" class="section-padding bg-dark-tint">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">From the Hot Clay Tandoor & Woks</span>
+                <h2 class="section-title">Explore Our Curated Menu</h2>
+                <div class="title-decoration">
+                    <span class="line"></span>
+                    <i data-lucide="utensils"></i>
+                    <span class="line"></span>
+                </div>
+                <p class="section-desc">
+                    Every dish is carefully prepared with fresh, premium spices and traditional Indian slow-cooking methods. Filter by category to view your favorites.
+                </p>
+            </div>
+            
+            <!-- Menu Filtering Tabs -->
+            <div class="menu-tabs-container">
+                <ul class="menu-tabs" id="menu-filter-tabs">
+                    <li><button class="menu-tab-btn active" data-filter="all">All Dishes</button></li>
+                    <li><button class="menu-tab-btn" data-filter="tandoori">Signature Tandoor</button></li>
+                    <li><button class="menu-tab-btn" data-filter="gravies">Mughlai Specialities</button></li>
+                    <li><button class="menu-tab-btn" data-filter="breads">Tandoori Flatbreads</button></li>
+                    <li><button class="menu-tab-btn" data-filter="biryani">Fragrant Biryanis</button></li>
+                </ul>
+            </div>
+            
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menu-items-grid">
+                
+                <!-- Item 1: Chicken Tandoori (Tandoor) -->
+                <div class="menu-item-card" data-category="tandoori" id="menu-item-1">
+                    <div class="item-img-container">
+                        <img src="assets/tandoori_chicken.png" alt="Signature sizzling plate of chicken tandoori">
+                        <span class="badge badge-chef"><i data-lucide="crown"></i> Chef's Signature</span>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-header">
+                            <h3 class="item-title">Signature Tandoori Chicken</h3>
+                            <span class="item-tag tag-nonveg"><span class="indicator-dot"></span> Non-Veg</span>
+                        </div>
+                        <p class="item-desc">
+                            The pride of Haveli. Plump bone-in spring chicken marinated overnight in fresh yogurt, lemon juice, and red kashmiri chilies, roasted to absolute juicy tenderness in our traditional clay tandoor.
+                        </p>
+                        <div class="item-footer">
+                            <div class="item-price">
+                                <span class="currency">₹</span>
+                                <span class="price-val">340</span>
+                                <span class="portion">/ Half Plate</span>
+                            </div>
+                            <button class="btn-add-booking" onclick="triggerAddToReservation('Signature Tandoori Chicken')">
+                                <i data-lucide="plus"></i> Add to Reservation
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2: Mutton Rogan Josh (Gravies) -->
+                <div class="menu-item-card" data-category="gravies" id="menu-item-2">
+                    <div class="item-img-container">
+                        <img src="assets/mutton_rogan_josh.png" alt="Elegant bowl of Mutton Rogan Josh lamb curry">
+                        <span class="badge badge-popular"><i data-lucide="sparkles"></i> Popular</span>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-header">
+                            <h3 class="item-title">Mutton Rogan Josh</h3>
+                            <span class="item-tag tag-nonveg"><span class="indicator-dot"></span> Non-Veg</span>
+                        </div>
+                        <p class="item-desc">
+                            Traditional Kashmiri-style slow-cooked lamb chunks cooked in an aromatic gravy infused with dry ginger, fennel, and whole ground spices, topped with a glistening layer of seasoned red oil.
+                        </p>
+                        <div class="item-footer">
+                            <div class="item-price">
+                                <span class="currency">₹</span>
+                                <span class="price-val">420</span>
+                                <span class="portion">/ Portion</span>
+                            </div>
+                            <button class="btn-add-booking" onclick="triggerAddToReservation('Mutton Rogan Josh')">
+                                <i data-lucide="plus"></i> Add to Reservation
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3: Garlic Naan (Breads) -->
+                <div class="menu-item-card" data-category="breads" id="menu-item-3">
+                    <div class="item-img-container">
+                        <img src="assets/garlic_naan.png" alt="Butter-dripping fresh garlic naan breads">
+                    </div>
+                    <div class="item-details">
+                        <div class="item-header">
+                            <h3 class="item-title">Butter Garlic Naan</h3>
+                            <span class="item-tag tag-veg"><span class="indicator-dot"></span> Veg</span>
+                        </div>
+                        <p class="item-desc">
+                            Super soft, pillowy, yeast-leavened flour dough hand-stretched, coated with freshly minced garlic cloves and chopped coriander, baked inside the clay tandoor walls, brushed with pure amul butter.
+                        </p>
+                        <div class="item-footer">
+                            <div class="item-price">
+                                <span class="currency">₹</span>
+                                <span class="price-val">70</span>
+                                <span class="portion">/ Piece</span>
+                            </div>
+                            <button class="btn-add-booking" onclick="triggerAddToReservation('Butter Garlic Naan')">
+                                <i data-lucide="plus"></i> Add to Reservation
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4: Butter Chicken (Gravies) -->
+                <div class="menu-item-card" data-category="gravies" id="menu-item-4">
+                    <div class="item-img-container">
+                        <div class="item-placeholder-img">
+                            <i data-lucide="soup"></i>
+                        </div>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-header">
+                            <h3 class="item-title">Creamy Butter Chicken</h3>
+                            <span class="item-tag tag-nonveg"><span class="indicator-dot"></span> Non-Veg</span>
+                        </div>
+                        <p class="item-desc">
+                            Juicy charcoal-grilled tandoori chicken pieces cooked in a rich, buttery, velvety tomato gravy, lightly sweetened and flavored with dried fenugreek leaves (kasuri methi) and fresh cream.
+                        </p>
+                        <div class="item-footer">
+                            <div class="item-price">
+                                <span class="currency">₹</span>
+                                <span class="price-val">360</span>
+                                <span class="portion">/ Portion</span>
+                            </div>
+                            <button class="btn-add-booking" onclick="triggerAddToReservation('Creamy Butter Chicken')">
+                                <i data-lucide="plus"></i> Add to Reservation
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5: Chicken Handi (Gravies) -->
+                <div class="menu-item-card" data-category="gravies" id="menu-item-5">
+                    <div class="item-img-container">
+                        <div class="item-placeholder-img">
+                            <i data-lucide="soup"></i>
+                        </div>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-header">
+                            <h3 class="item-title">Haveli Chicken Handi</h3>
+                            <span class="item-tag tag-nonveg"><span class="indicator-dot"></span> Non-Veg</span>
+                        </div>
+                        <p class="item-desc">
+                            A decadent local favorite. Chicken pieces cooked in an authentic thick gravy inside a traditional clay handi pot, flavored with garlic, ground coriander, green chilies, and black pepper.
+                        </p>
+                        <div class="item-footer">
+                            <div class="item-price">
+                                <span class="currency">₹</span>
+                                <span class="price-val">380</span>
+                                <span class="portion">/ Portion</span>
+                            </div>
+                            <button class="btn-add-booking" onclick="triggerAddToReservation('Haveli Chicken Handi')">
+                                <i data-lucide="plus"></i> Add to Reservation
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 6: Chicken Biryani (Biryani) -->
+                <div class="menu-item-card" data-category="biryani" id="menu-item-6">
+                    <div class="item-img-container">
+                        <div class="item-placeholder-img">
+                            <i data-lucide="cooking-pot"></i>
+                        </div>
+                        <span class="badge badge-popular"><i data-lucide="flame"></i> Top Seller</span>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-header">
+                            <h3 class="item-title">Dum-Pukht Chicken Biryani</h3>
+                            <span class="item-tag tag-nonveg"><span class="indicator-dot"></span> Non-Veg</span>
+                        </div>
+                        <p class="item-desc">
+                            Exquisite long-grain basmati rice and marinated chicken layered with brown onions, fresh mint, cilantro, and saffron-infused milk, slow-cooked on "dum" under a sealed dough lid.
+                        </p>
+                        <div class="item-footer">
+                            <div class="item-price">
+                                <span class="currency">₹</span>
+                                <span class="price-val">350</span>
+                                <span class="portion">/ Portion</span>
+                            </div>
+                            <button class="btn-add-booking" onclick="triggerAddToReservation('Dum-Pukht Chicken Biryani')">
+                                <i data-lucide="plus"></i> Add to Reservation
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 7: Paneer Tikka (Tandoor) -->
+                <div class="menu-item-card" data-category="tandoori" id="menu-item-7">
+                    <div class="item-img-container">
+                        <div class="item-placeholder-img">
+                            <i data-lucide="flame"></i>
+                        </div>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-header">
+                            <h3 class="item-title">Classic Tandoori Paneer Tikka</h3>
+                            <span class="item-tag tag-veg"><span class="indicator-dot"></span> Veg</span>
+                        </div>
+                        <p class="item-desc">
+                            Fresh cubes of cottage cheese, capsicum, onion, and tomatoes skewered and marinated in a robust, spiced hung curd mixture, roasted in clay tandoor. Served with green chutney.
+                        </p>
+                        <div class="item-footer">
+                            <div class="item-price">
+                                <span class="currency">₹</span>
+                                <span class="price-val">280</span>
+                                <span class="portion">/ Plate</span>
+                            </div>
+                            <button class="btn-add-booking" onclick="triggerAddToReservation('Classic Tandoori Paneer Tikka')">
+                                <i data-lucide="plus"></i> Add to Reservation
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 8: Tandoori Roti (Breads) -->
+                <div class="menu-item-card" data-category="breads" id="menu-item-8">
+                    <div class="item-img-container">
+                        <div class="item-placeholder-img">
+                            <i data-lucide="cookie"></i>
+                        </div>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-header">
+                            <h3 class="item-title">Traditional Tandoori Roti</h3>
+                            <span class="item-tag tag-veg"><span class="indicator-dot"></span> Veg</span>
+                        </div>
+                        <p class="item-desc">
+                            Whole wheat flatbread baked on the blazing hot inner clay walls of our tandoor oven, served hot and crisp. Optionally brushed with melted butter.
+                        </p>
+                        <div class="item-footer">
+                            <div class="item-price">
+                                <span class="currency">₹</span>
+                                <span class="price-val">25</span>
+                                <span class="portion">/ Piece</span>
+                            </div>
+                            <button class="btn-add-booking" onclick="triggerAddToReservation('Traditional Tandoori Roti')">
+                                <i data-lucide="plus"></i> Add to Reservation
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== VISUAL GALLERY SECTION ==================== -->
+    <section id="gallery" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">Capturing Haveli's Moments</span>
+                <h2 class="section-title">Our Visual Gallery</h2>
+                <div class="title-decoration">
+                    <span class="line"></span>
+                    <i data-lucide="image"></i>
+                    <span class="line"></span>
+                </div>
+                <p class="section-desc">
+                    Explore real photos from Haveli's showing our grand brick exterior facade, warm ambient candlelight tables, live tandoor woks, and signature Mughlai recipes.
+                </p>
+            </div>
+            
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="photo-gallery-grid">
+                
+                <!-- Facade -->
+                <div class="gallery-item" data-title="Grand Heritage Facade" data-desc="Grand brick arches and warm entrance lights reminiscent of traditional Indian Haveli palaces.">
+                    <img src="assets/hero_facade.png" alt="Grand Haveli Restaurant Heritage Facade Building">
+                    <div class="gallery-item-overlay">
+                        <i data-lucide="zoom-in"></i>
+                        <h4>Grand Heritage Facade</h4>
+                        <span>Building Exterior</span>
+                    </div>
+                </div>
+
+                <!-- Dining Seating -->
+                <div class="gallery-item" data-title="Warm Dining Atmosphere" data-desc="Cozy candlelit family tables separated by polished glass dividers for visual elegance and privacy.">
+                    <img src="assets/dining_ambience.png" alt="Warm Cozy Dining Seating inside Haveli's Restaurant">
+                    <div class="gallery-item-overlay">
+                        <i data-lucide="zoom-in"></i>
+                        <h4>Warm Cozy Dining Seating</h4>
+                        <span>Interior Design</span>
+                    </div>
+                </div>
+
+                <!-- Live Tandoor -->
+                <div class="gallery-item" data-title="Art of Clay-Oven Baking" data-desc="Chefs baking soft, pillowy garlic naans inside our extremely hot live clay oven.">
+                    <img src="assets/tandoor_cooking.png" alt="Hot clay tandoor oven live cooking naans">
+                    <div class="gallery-item-overlay">
+                        <i data-lucide="zoom-in"></i>
+                        <h4>Active Clay Tandoor Oven</h4>
+                        <span>Live Kitchen</span>
+                    </div>
+                </div>
+
+                <!-- Tandoori Chicken -->
+                <div class="gallery-item" data-title="Signature Tandoori Roast" data-desc="Smoky, juicy Chicken Tandoori platter roasted with authentic spices and garnished with onions.">
+                    <img src="assets/tandoori_chicken.png" alt="Signature roasted tandoori chicken plate garnished with lemon">
+                    <div class="gallery-item-overlay">
+                        <i data-lucide="zoom-in"></i>
+                        <h4>Signature Chicken Tandoori</h4>
+                        <span>Food Photography</span>
+                    </div>
+                </div>
+
+                <!-- Mutton Curry -->
+                <div class="gallery-item" data-title="Mutton Rogan Josh" data-desc="Rich, fragrant Kashmiri lamb curry cooked slowly with traditional grounded spices.">
+                    <img src="assets/mutton_rogan_josh.png" alt="Rich red Mutton Rogan Josh gravy in brass bowl">
+                    <div class="gallery-item-overlay">
+                        <i data-lucide="zoom-in"></i>
+                        <h4>Mutton Rogan Josh</h4>
+                        <span>Food Photography</span>
+                    </div>
+                </div>
+
+                <!-- Naan bread -->
+                <div class="gallery-item" data-title="Butter Garlic Naan" data-desc="Steaming hot, fresh flatbread layered with pure butter and crushed garlic.">
+                    <img src="assets/garlic_naan.png" alt="Gourmet butter garlic naan bread platter">
+                    <div class="gallery-item-overlay">
+                        <i data-lucide="zoom-in"></i>
+                        <h4>Buttered Garlic Naan</h4>
+                        <span>Food Photography</span>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GUEST REVIEWS SECTION ==================== -->
+    <section id="reviews" class="section-padding bg-dark-tint">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">What Our Patrons Say</span>
+                <h2 class="section-title">Google Customer Reviews</h2>
+                <div class="title-decoration">
+                    <span class="line"></span>
+                    <i data-lucide="message-square"></i>
+                    <span class="line"></span>
+                </div>
+            </div>
+            
+            <div class="reviews-grid">
+                
+                <!-- Ratings Summary Card -->
+                <div class="ratings-summary-card">
+                    <h3 class="summary-title">Overall Guest Rating</h3>
+                    <div class="rating-large">4.8</div>
+                    <div class="rating-stars" id="summary-stars">
+                        <i data-lucide="star" class="fill-gold"></i>
+                        <i data-lucide="star" class="fill-gold"></i>
+                        <i data-lucide="star" class="fill-gold"></i>
+                        <i data-lucide="star" class="fill-gold"></i>
+                        <i data-lucide="star" class="fill-gold"></i>
+                    </div>
+                    <p class="summary-meta">Based on 532 verified guest reviews on Google Maps Listing</p>
+                    
+                    <div class="rating-bars-container">
+                        <div class="rating-bar-row">
+                            <span>5 <i data-lucide="star"></i></span>
+                            <div class="bar-bg"><div class="bar-fill" style="width: 88%"></div></div>
+                            <span>88%</span>
+                        </div>
+                        <div class="rating-bar-row">
+                            <span>4 <i data-lucide="star"></i></span>
+                            <div class="bar-bg"><div class="bar-fill" style="width: 9%"></div></div>
+                            <span>9%</span>
+                        </div>
+                        <div class="rating-bar-row">
+                            <span>3 <i data-lucide="star"></i></span>
+                            <div class="bar-bg"><div class="bar-fill" style="width: 2%"></div></div>
+                            <span>2%</span>
+                        </div>
+                        <div class="rating-bar-row">
+                            <span>2 <i data-lucide="star"></i></span>
+                            <div class="bar-bg"><div class="bar-fill" style="width: 1%"></div></div>
+                            <span>1%</span>
+                        </div>
+                        <div class="rating-bar-row">
+                            <span>1 <i data-lucide="star"></i></span>
+                            <div class="bar-bg"><div class="bar-fill" style="width: 0%"></div></div>
+                            <span>0%</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Reviews List & Submission -->
+                <div class="reviews-feed-container">
+                    <div class="reviews-list" id="reviews-list-container">
+                        
+                        <!-- Review 1 -->
+                        <div class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-avatar">AP</div>
+                                <div class="reviewer-info">
+                                    <h4 class="reviewer-name">Amit Patel</h4>
+                                    <span class="reviewer-badge"><i data-lucide="shield-check"></i> Local Guide</span>
+                                </div>
+                                <div class="review-rating">
+                                    <i data-lucide="star"></i>
+                                    <i data-lucide="star"></i>
+                                    <i data-lucide="star"></i>
+                                    <i data-lucide="star"></i>
+                                    <i data-lucide="star"></i>
+                                </div>
+                            </div>
+                            <p class="review-content">
+                                Hands down the best Chicken Tandoori in Modasa! The chicken is exceptionally juicy and has a deep smoky flavor. The garlic naans were warm and absolutely delicious. The ambient candlelit tables make the environment feel incredibly relaxing. Perfect spot for family dinner!
+                            </p>
+                            <span class="review-date">Reviewed 3 days ago</span>
+                        </div>
+
+                        <!-- Review 2 -->
+                        <div class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-avatar">PS</div>
+                                <div class="reviewer-info">
+                                    <h4 class="reviewer-name">Priyesh Shah</h4>
+                                    <span class="reviewer-badge"><i data-lucide="check"></i> Verified Patron</span>
+                                </div>
+                                <div class="review-rating">
+                                    <i data-lucide="star"></i>
+                                    <i data-lucide="star"></i>
+                                    <i data-lucide="star"></i>
+                                    <i data-lucide="star"></i>
+                                    <i data-lucide="star"></i>
+                                </div>
+                            </div>
+                            <p class="review-content">
+                                Haveli's Restaurant is our absolute go-to whenever we travel near Mahisagar district. The brick heritage design is very beautiful. Service is fast and very warm. Ample space for parking right at the highway makes stopping here completely hassle-free. Must try the mutton rogan josh!
+                            </p>
+                            <span class="review-date">Reviewed 1 week ago</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Write a Live Simulated Review -->
+                    <div class="review-form-card">
+                        <h4>Leave a Live Guest Review</h4>
+                        <p class="form-desc">Dine with us recently? Share your simulated rating below to add it live to the wall!</p>
+                        
+                        <form id="live-review-form" onsubmit="handleReviewSubmit(event)">
+                            <div class="form-row-two">
+                                <div class="form-group">
+                                    <label for="review-name">Your Name</label>
+                                    <input type="text" id="review-name" required placeholder="e.g., Sneha Sharma">
+                                </div>
+                                <div class="form-group">
+                                    <label for="review-stars">Rating</label>
+                                    <div class="star-rating-select" id="star-picker">
+                                        <i data-lucide="star" data-value="1" class="picker-star active"></i>
+                                        <i data-lucide="star" data-value="2" class="picker-star active"></i>
+                                        <i data-lucide="star" data-value="3" class="picker-star active"></i>
+                                        <i data-lucide="star" data-value="4" class="picker-star active"></i>
+                                        <i data-lucide="star" data-value="5" class="picker-star active"></i>
+                                    </div>
+                                    <input type="hidden" id="review-stars-value" value="5">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="review-text">Your Dining Experience</label>
+                                <textarea id="review-text" rows="3" required placeholder="Tell other guests about the food, ambience, and hospitality..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-gold btn-block" id="btn-submit-review">
+                                <i data-lucide="send"></i> Post Review Live
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BOOKING & RESERVATION SECTION ==================== -->
+    <section id="reservation" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">Secure Your Seat at the Table</span>
+                <h2 class="section-title">Interactive Table Reservation</h2>
+                <div class="title-decoration">
+                    <span class="line"></span>
+                    <i data-lucide="calendar-heart"></i>
+                    <span class="line"></span>
+                </div>
+                <p class="section-desc">
+                    Avoid waiting lists. Use our visual booking planner below to choose your favorite dining spot, set your schedule, and receive instant seat confirmations.
+                </p>
+            </div>
+            
+            <div class="reservation-layout-grid">
+                
+                <!-- Seating Plan Interactive Map -->
+                <div class="seating-map-card">
+                    <div class="map-card-header">
+                        <h3><i data-lucide="map"></i> Select Your Desired Table Spot</h3>
+                        <p>Click on any glowing green table below to reserve it.</p>
+                    </div>
+                    
+                    <div class="seating-map-canvas">
+                        <!-- Entrance Wall representation -->
+                        <div class="wall entrance-wall"><span>Grand Sandstone Entrance Lobby</span></div>
+                        
+                        <div class="tables-container" id="interactive-tables-grid">
+                            
+                            <!-- Table 1 -->
+                            <div class="table-element table-two-seater available" data-table-id="1" data-capacity="2">
+                                <div class="chairs chairs-top-bottom">
+                                    <span class="chair"></span>
+                                    <span class="chair"></span>
+                                </div>
+                                <div class="table-surface">
+                                    <span class="table-label">T1</span>
+                                    <span class="table-cap">2 Seats</span>
+                                </div>
+                            </div>
+
+                            <!-- Table 2 -->
+                            <div class="table-element table-four-seater available" data-table-id="2" data-capacity="4">
+                                <div class="chairs chairs-left-right">
+                                    <span class="chair"></span><span class="chair"></span>
+                                    <span class="chair"></span><span class="chair"></span>
+                                </div>
+                                <div class="table-surface">
+                                    <span class="table-label">T2</span>
+                                    <span class="table-cap">4 Seats</span>
+                                </div>
+                            </div>
+
+                            <!-- Table 3 (Window) -->
+                            <div class="table-element table-four-seater available window-seat" data-table-id="3" data-capacity="4">
+                                <div class="chairs chairs-left-right">
+                                    <span class="chair"></span><span class="chair"></span>
+                                    <span class="chair"></span><span class="chair"></span>
+                                </div>
+                                <div class="table-surface">
+                                    <span class="table-label">T3</span>
+                                    <span class="table-cap">4 Seats</span>
+                                    <span class="window-indicator"><i data-lucide="layout"></i> Window</span>
+                                </div>
+                            </div>
+
+                            <!-- Table 4 (Family Sofa) -->
+                            <div class="table-element table-six-seater available family-booth" data-table-id="4" data-capacity="6">
+                                <div class="chairs chairs-circle">
+                                    <span class="chair"></span><span class="chair"></span><span class="chair"></span>
+                                    <span class="chair"></span><span class="chair"></span><span class="chair"></span>
+                                </div>
+                                <div class="table-surface">
+                                    <span class="table-label">T4</span>
+                                    <span class="table-cap">6 Seats</span>
+                                    <span class="family-indicator"><i data-lucide="sparkles"></i> Sofa Booth</span>
+                                </div>
+                            </div>
+
+                            <!-- Table 5 (Royal Private Cabin) -->
+                            <div class="table-element table-eight-seater available royal-cabin" data-table-id="5" data-capacity="8">
+                                <div class="chairs chairs-circle">
+                                    <span class="chair"></span><span class="chair"></span><span class="chair"></span><span class="chair"></span>
+                                    <span class="chair"></span><span class="chair"></span><span class="chair"></span><span class="chair"></span>
+                                </div>
+                                <div class="table-surface">
+                                    <span class="table-label">T5</span>
+                                    <span class="table-cap">8 Seats</span>
+                                    <span class="royal-indicator"><i data-lucide="crown"></i> Royal Cabin</span>
+                                </div>
+                            </div>
+                            
+                        </div>
+                        
+                        <!-- Map Legend -->
+                        <div class="map-legend">
+                            <div class="legend-item"><span class="legend-dot status-available"></span> Available</div>
+                            <div class="legend-item"><span class="legend-dot status-selected"></span> Your Choice</div>
+                            <div class="legend-item"><span class="legend-dot status-occupied"></span> Booked</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Reservation Glassmorphic Booking Form -->
+                <div class="reservation-form-card">
+                    <div class="form-card-header">
+                        <h3>Book Your Seating Spot</h3>
+                        <p>Complete your booking details. Standard table reservation is completely free.</p>
+                    </div>
+                    
+                    <form id="table-reservation-form" onsubmit="handleReservationSubmit(event)">
+                        <div class="form-group">
+                            <label for="book-name">Full Name</label>
+                            <div class="input-with-icon">
+                                <i data-lucide="user"></i>
+                                <input type="text" id="book-name" required placeholder="e.g., Rohan Verma">
+                            </div>
+                        </div>
+
+                        <div class="form-row-two">
+                            <div class="form-group">
+                                <label for="book-phone">Phone Number</label>
+                                <div class="input-with-icon">
+                                    <i data-lucide="phone"></i>
+                                    <input type="tel" id="book-phone" required pattern="[0-9]{10}" placeholder="10-digit Mobile No.">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="book-guests">Number of Guests</label>
+                                <div class="input-with-icon">
+                                    <i data-lucide="users"></i>
+                                    <select id="book-guests" required onchange="filterTablesByCapacity()">
+                                        <option value="1">1 Guest</option>
+                                        <option value="2" selected>2 Guests</option>
+                                        <option value="3">3 Guests</option>
+                                        <option value="4">4 Guests</option>
+                                        <option value="5">5 Guests</option>
+                                        <option value="6">6 Guests</option>
+                                        <option value="7">7 Guests</option>
+                                        <option value="8">8 Guests</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-row-two">
+                            <div class="form-group">
+                                <label for="book-date">Select Date</label>
+                                <div class="input-with-icon">
+                                    <i data-lucide="calendar"></i>
+                                    <input type="date" id="book-date" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="book-time">Select Time Slot</label>
+                                <div class="input-with-icon">
+                                    <i data-lucide="clock"></i>
+                                    <select id="book-time" required>
+                                        <option value="08:00">8:00 AM (Breakfast)</option>
+                                        <option value="09:00">9:00 AM</option>
+                                        <option value="10:00">10:00 AM</option>
+                                        <option value="11:00">11:00 AM</option>
+                                        <option value="12:00">12:00 PM</option>
+                                        <option value="13:00">1:00 PM (Lunch)</option>
+                                        <option value="14:00">2:00 PM</option>
+                                        <option value="15:00">3:00 PM</option>
+                                        <option value="17:00">5:00 PM</option>
+                                        <option value="18:00">6:00 PM</option>
+                                        <option value="19:00" selected>7:00 PM (Dinner)</option>
+                                        <option value="20:00">8:00 PM</option>
+                                        <option value="21:00">9:00 PM</option>
+                                        <option value="22:00">10:00 PM</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Selected Table Info -->
+                        <div class="selected-table-badge" id="booking-selected-table-badge">
+                            <i data-lucide="info"></i> No table chosen yet. Choose T1-T5 on the layout map or let us auto-assign.
+                        </div>
+                        <input type="hidden" id="selected-table-input" value="">
+                        
+                        <!-- Add Preferred Dish Choice (Simulated Pre-order Option) -->
+                        <div class="form-group">
+                            <label for="book-preorder">Pre-Add Signature Dishes to Table? (Optional)</label>
+                            <div class="input-with-icon">
+                                <i data-lucide="shopping-basket"></i>
+                                <input type="text" id="book-preorder" readonly placeholder="Click '+' on menu items to add instantly" class="readonly-input">
+                                <button type="button" class="btn-clear-preorder" id="clear-preorder-btn" style="display:none;" onclick="clearPreorders()">Clear</button>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-gold btn-block btn-lg" id="btn-submit-booking">
+                            <i data-lucide="clipboard-check"></i> Confirm Reservation
+                        </button>
+                    </form>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER SECTION ==================== -->
+    <footer id="footer">
+        <div class="footer-decor"></div>
+        <div class="container">
+            <div class="footer-grid">
+                
+                <!-- Column 1: Info -->
+                <div class="footer-col footer-info">
+                    <a href="#hero" class="logo">
+                        <span class="logo-haveli">HAVELI'S</span>
+                        <span class="logo-sub">RESTAURANT</span>
+                    </a>
+                    <p class="footer-desc">
+                        A beautiful fusion of majestic heritage Indian architecture and award-winning culinary mastery specializing in Mughlai, North Indian roasted tandoori chicken, and clay-oven flatbreads.
+                    </p>
+                    <div class="rating-mini">
+                        <i data-lucide="star" class="fill-gold"></i>
+                        <span class="rating-val">4.8 / 5</span>
+                        <span class="reviews-count">(532+ Reviews on Google)</span>
+                    </div>
+                </div>
+
+                <!-- Column 2: Hours -->
+                <div class="footer-col footer-hours">
+                    <h4>Opening Hours</h4>
+                    <ul>
+                        <li><span class="day">Monday</span> <span class="time">8:00 AM - 10:00 PM</span></li>
+                        <li><span class="day">Tuesday</span> <span class="time">8:00 AM - 10:00 PM</span></li>
+                        <li><span class="day">Wednesday</span> <span class="time">8:00 AM - 10:00 PM</span></li>
+                        <li><span class="day">Thursday</span> <span class="time">8:00 AM - 10:00 PM</span></li>
+                        <li><span class="day">Friday</span> <span class="time">8:00 AM - 10:00 PM</span></li>
+                        <li><span class="day">Saturday</span> <span class="time">8:00 AM - 10:00 PM</span></li>
+                        <li><span class="day">Sunday</span> <span class="time">8:00 AM - 10:00 PM</span></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Contact & Directions -->
+                <div class="footer-col footer-contact">
+                    <h4>Find & Contact Us</h4>
+                    <ul class="contact-details">
+                        <li>
+                            <i data-lucide="map-pin"></i>
+                            <span>Ronak Society, Modasa Highway, Modasa, Gujarat 383315</span>
+                        </li>
+                        <li>
+                            <i data-lucide="phone-call"></i>
+                            <span>+91 98765 43210</span>
+                        </li>
+                        <li>
+                            <i data-lucide="mail"></i>
+                            <span>hospitality@havelisrestaurant.com</span>
+                        </li>
+                    </ul>
+                    
+                    <div class="footer-map-container" style="margin-bottom: 20px; border-radius: 6px; overflow: hidden; border: 1px solid var(--glass-border); height: 180px; box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
+                        <iframe src="https://maps.google.com/maps?q=Haveli's%20Restaurant,%20Modasa,%20Gujarat&z=15&output=embed" width="100%" height="100%" style="border:0; filter: grayscale(0.2) contrast(1.1);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    
+                    <a href="https://www.google.com/maps/place/Haveli's+Restaurant/@23.4585244,73.2942403,705m/data=!3m2!1e3!4b1!4m6!3m5!1s0x395df1fec56f7e05:0xd8e075a356f5c5b2!8m2!3d23.4585244!4d73.2942403!16s%2Fg%2F11rg8v4g00" target="_blank" class="btn btn-outline btn-sm btn-map-link">
+                        <i data-lucide="navigation"></i> Open Full Google Maps & Photos
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Haveli's Restaurant, Modasa. All Rights Reserved. Crafted with love representing authentic culinary legacy.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== INTERACTIVE GALLERY LIGHTBOX MODAL ==================== -->
+    <div class="lightbox-modal" id="gallery-lightbox">
+        <button class="lightbox-close" id="lightbox-close-btn" aria-label="Close Lightbox">&times;</button>
+        <button class="lightbox-nav nav-prev" id="lightbox-prev-btn" aria-label="Previous Image"><i data-lucide="chevron-left"></i></button>
+        <button class="lightbox-nav nav-next" id="lightbox-next-btn" aria-label="Next Image"><i data-lucide="chevron-right"></i></button>
+        
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightbox-img">
+            <div class="lightbox-info">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-desc"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== RESERVATION CONFIRMATION DIALOG ==================== -->
+    <div class="success-dialog-modal" id="booking-success-modal">
+        <div class="success-card glass-panel animate-zoom-in">
+            <div class="success-icon-container">
+                <i data-lucide="check-circle-2"></i>
+            </div>
+            <h2>Reservation Confirmed!</h2>
+            <p class="success-lead">We've saved a perfect table for you at Haveli's Restaurant.</p>
+            
+            <div class="booking-receipt-details">
+                <div class="receipt-row">
+                    <span class="label">Guest Name:</span>
+                    <span class="value" id="receipt-name">Rohan Verma</span>
+                </div>
+                <div class="receipt-row">
+                    <span class="label">Date & Time:</span>
+                    <span class="value" id="receipt-datetime">May 31, 2026 at 7:00 PM</span>
+                </div>
+                <div class="receipt-row">
+                    <span class="label">Table Reserved:</span>
+                    <span class="value highlight-gold" id="receipt-table">Table T3 (4 Seats, Window Seat)</span>
+                </div>
+                <div class="receipt-row">
+                    <span class="label">Number of Guests:</span>
+                    <span class="value" id="receipt-guests">2 Guests</span>
+                </div>
+                <div class="receipt-row" id="receipt-preorder-row" style="display:none;">
+                    <span class="label">Pre-Added Dishes:</span>
+                    <span class="value" id="receipt-preorder">None</span>
+                </div>
+            </div>
+            
+            <p class="receipt-note">A confirmation ticket has been simulated and sent to your mobile. Please show this receipt at the entrance lobby on arrival.</p>
+            
+            <button class="btn btn-gold btn-lg btn-block" onclick="closeSuccessModal()">
+                Done, Thank You!
+            </button>
+        </div>
+    </div>
+
+    <!-- Custom Script Link -->
+    <script src="script.js"></script>
+</body>
+</html>
